@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --font-poppins: 'Poppins';
+}
+
+@layer base {
+  body {
+    font-family: var(--font-poppins);
+  }
+  :root,
+  .light {
+    --nav: #F7F5EF;
+    --nav-text: #33414B;
+    --nav-hover: #4D8999;
+    --nav-border: #D4DDE0;
+    --background: #EEF2F3;
+    --text: #202B35;
+    --card: #D4DDE0;
+    --btnBackground: #4d899938;
+    --hero-text: #087F6B;
+    --spotlight: #8a8e8e;
+    /* --background: #fbeaff;
+    --text: #4100cc;
+    --card: #64baaa;
+    --btnBackground: #e5d4e9; */
+  }
+
+  .dark {
+    --nav: #172235;
+    --nav-text: #C8D3E3;
+    --nav-hover: #76B7C8;
+    --nav-border: #29384F;
+    --background: #101827;
+    --text: #E8EEF7;
+    --card: #1D2A40;
+    --btnBackground: #76b8c820;
+    --hero-text: #7FFFD4;
+    --spotlight: #38475b;
+    /* --background: #4100cc;
+    --text: #fbeaff;
+    --card: #64baaa;
+    --btnBackground: #5d27d3; */
+  }
+}
+
+.app {
+  min-height: 100vh;
+  background-color: var(--background);
+  color: var(--text);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.card {
+  background-color: var(--card);
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  background-color: var(--btnBackground);
+  /* opacity: 0.7; */
+}
+
+#about, #projects, #contact {
+  scroll-margin-top: 90px;
+}
