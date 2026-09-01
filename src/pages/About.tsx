@@ -3,7 +3,7 @@ function About() {
 
   return (
     <div className="px-15 md:px-25 pb-18">
-      <h1 className="flex items-center gap-1 text-3xl">/ about me &nbsp;<hr className="flex-1"/></h1>
+      <h1 className="flex items-center gap-1 text-4xl font-semibold">/ about me &nbsp;<hr className="flex-1"/></h1>
       <div className="flex flex-col md:flex-row gap-17.5 mt-18 ">
         <div><img className="rounded-md w-full md:w-150 mt-4" src={aboutPic} alt="About me"></img></div>
         <div className="leading-8">
