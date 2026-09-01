@@ -88,7 +88,7 @@ function Navbar({ darkMode, toggleTheme }: NavbarProps) {
           >
             Contact
           </a>
-          <a href="src/assets/SanchitaGupta.pdf" download="SanchitaGupta.pdf">
+          <a href={resume} download="SanchitaGupta.pdf">
           <div
             onClick={closeMenu}
             className="hover:text-(--nav-hover) flex gap-1"
