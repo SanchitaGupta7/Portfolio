@@ -1,75 +1,127 @@
-# React + TypeScript + Vite
+# ✨ Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to my personal portfolio!
 
-Currently, two official plugins are available:
+I built this website to have a space where I could showcase my projects, skills and the things I've been working on while learning and growing as a developer.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Rather than keeping it as a simple static portfolio, I wanted to experiment with interactive UI and 3D elements to make the experience feel a little more personal and fun.
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* 👩‍💻 About section with a brief introduction and skills
+* 💼 Projects section showcasing my work
+* 📄 Resume download
+* 📬 Contact section
+* 🎨 Responsive and interactive UI
+* 🌗 Light and dark theme
+* 🪪 Interactive 3D profile card
+* ✨ Animated text and UI elements
+* 📱 Responsive layout for different screen sizes
+* 🔗 Links to GitHub and other profiles
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+* React
+* TypeScript
+* Vite
+* Tailwind CSS
+* React Bits
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 📁 Project Structure
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```text
+Portfolio/
+├── src/
+│   ├── assets/          # Images and other assets
+│   ├── components/      # Reusable UI and 3D components
+│   ├── pages/           # Portfolio pages/sections
+│   ├── App.tsx          # Main application component
+│   ├── index.css        # Global styles
+│   └── main.tsx         # Application entry point
+│
+├── public/
+├── index.html
+├── package.json
+├── vite.config.ts
+└── README.md
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## ⚙️ Getting Started
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### Prerequisites
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+Make sure you have **Node.js** and **npm** installed.
 
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/SanchitaGupta7/Portfolio.git
+cd Portfolio
 ```
+
+Install the dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+The application will be available at the local URL provided by Vite.
+
+### Build for Production
+
+```bash
+npm run build
+```
+
+To preview the production build:
+
+```bash
+npm run preview
+```
+
+## 🌐 Live Portfolio
+
+**Live Demo:**
+https://portfolio-omega-five-g0cg9wtwj4.vercel.app/
+
+## 📸 Preview
+
+<img width="959" height="491" alt="image" src="https://github.com/user-attachments/assets/33fffdf0-433c-4e7d-b183-36eac340eaa2" />
+
+## 🧠 What I Learned
+
+Working on this portfolio helped me get more comfortable with:
+
+* Building reusable React components
+* Using TypeScript with React
+* Creating responsive layouts with Tailwind CSS
+* Working with React Bits
+* Adding interactive 3D elements to a web application
+* Structuring a React project
+* Designing a website around both usability and visual experience
+
+## 🔮 Future Improvements
+
+Some things I may explore in future versions:
+
+* Improve accessibility
+* Add more interactive 3D elements
+* Further optimize performance
+* Add more project details and case studies
+* Continue refining the mobile experience
+
+## 👩‍💻 Author
+
+Sanchita Gupta
+
+---
+
+⭐ If you found this project interesting, feel free to explore the code!
